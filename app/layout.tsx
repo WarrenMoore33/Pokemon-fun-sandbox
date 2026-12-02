@@ -3,6 +3,8 @@ import { Geist, Geist_Mono } from "next/font/google";
 import "bootstrap/dist/css/bootstrap.min.css";
 import "./globals.css";
 import Link from "next/link";
+import Header from "./_components/Header/Header";
+import Footer from "./_components/Footer/Footer";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -26,33 +28,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
-        <header>
-          <div className="container">
-            <h1 className="">
-              Choose Your Pokemon <span>and stuff</span>
-            </h1>
-          </div>
-          <nav>
-            <ul className="container d-flex justify-content-end gap-2">
-              <li>
-                <Link href="/">Home</Link>
-              </li>
-              <li>
-                <Link href="/pokedex">Pokedex</Link>
-              </li>
-              <li>
-                <Link href="/fight">Let's Fight</Link>
-              </li>
-              <li>
-                <Link href="/idk">IDK</Link>
-              </li>
-              <li>
-                <Link href="/about">About</Link>
-              </li>
-            </ul>
-          </nav>
-        </header>
+        <Header />
         {children}
+        <Footer />
       </body>
     </html>
   );

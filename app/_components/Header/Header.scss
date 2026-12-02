@@ -1,0 +1,31 @@
+header {
+  background: #ef5351;
+  padding: 50px 0;
+  align-items: center;
+  margin-bottom: 40px;
+  box-shadow: 2px 2px 2px #333;
+  h1 {
+    color: #feca1c;
+    paint-order: stroke fill;
+    -webkit-text-stroke: 8px #3761a8;
+    font-weight: 900;
+  }
+  nav {
+    ul {
+      list-style: none;
+      gap: 20px;
+      li {
+       
+        a {
+            font-size: 1.25rem;
+          color: white;
+          text-decoration: none;
+          font-weight: 600;
+          &:hover {
+            color: #3761a8;
+          }
+        }
+      }
+    }
+  }
+}

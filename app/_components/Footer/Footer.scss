@@ -1,0 +1,25 @@
+footer {
+  background: #ef5351;
+  padding: 50px 0;
+  align-items: center;
+  margin-top: 40px;
+  box-shadow: 2px -2px 2px #333;
+  nav {
+    ul {
+      list-style: none;
+      gap: 20px;
+      li {
+       
+        a {
+            font-size: 1.25rem;
+          color: white;
+          text-decoration: none;
+          font-weight: 600;
+          &:hover {
+            color: #3761a8;
+          }
+        }
+      }
+    }
+  }
+}
